@@ -14,5 +14,5 @@ São coleções de controles para detectar e migigar riscos como
 - Hate
 - Conteúdo sexual
 - Ataques indiretos etc
-
+                
 ## Proteção de Segurança
