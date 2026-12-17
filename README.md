@@ -81,4 +81,6 @@
 - 🗂️ Azure AI Search: Indexação, Enriquecimento e Repositório de Conhecimento
 ### 🧪 Lab prático em todos os topicos citados a cima
 
+### Certificado de Conclusão do Terinamento Microsoft em Parceria com DIO
+
 ![certificado](public/img/certificado.png)
