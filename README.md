@@ -21,7 +21,7 @@
 
 - 🤖 Desenvolvendo **Agentes de IA** com Microsoft Foundry e Visual Studio Code
 
-- 🧪 **Lab prático em todos os topicos citados a cima**
+### 🧪 Lab prático em todos os topicos citados a cima
 
 ---
 
@@ -42,11 +42,10 @@
 - 🤖 Desenvolvendo Agentes de IA com o Microsoft Agent Framework
 
 - 🧩 Orquestrando Soluções Multiagente com o Microsoft Agent Framework
+### 🧪 Lab prático em todos os topicos citados a cima
 
 ---
-
 ## 📘 Modulo 03 - Implementar Soluções de Visão Computacional (AI-103)
-
 ### 🎯 3º DOMÍNIO
 
 - 👁️ Visão Computacional e IA Multimodal no Microsoft Foundry: Imagens e Vídeos
@@ -67,6 +66,8 @@
 
 - 🌍 Traduzindo Texto e Fala com o Azure Translator e Foundry Tools
 
+### 🧪 Lab prático em todos os topicos citados a cima
+
 ---
 
 ## 📘 Modulo 05 - Implementar SoluçõesExtração de Informações (AI-103)
@@ -78,3 +79,4 @@
 - 🔍 Analisando Documentos, Áudio e Vídeo com Document Intelligence e Content Understanding
 
 - 🗂️ Azure AI Search: Indexação, Enriquecimento e Repositório de Conhecimento
+### 🧪 Lab prático em todos os topicos citados a cima
