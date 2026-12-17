@@ -80,3 +80,5 @@
 
 - 🗂️ Azure AI Search: Indexação, Enriquecimento e Repositório de Conhecimento
 ### 🧪 Lab prático em todos os topicos citados a cima
+
+![certificado](public/img/certificado.png)
